@@ -92,7 +92,7 @@ For others, aka. the ones that just want a pure install to a partition. You may 
 
 And from that AUR helper get the ```mkinitcpio-dir``` package.
 
-Once you got it, open up ```/etc/mkinitcpio.conf``` with your favourite text editor and add ```d  ir``` to HOOKS.
+Once you got it, open up ```/etc/mkinitcpio.conf``` with your favourite text editor and add ```dir``` to HOOKS.
 
 ### Configuring initram
 
