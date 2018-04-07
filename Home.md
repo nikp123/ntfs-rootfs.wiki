@@ -142,4 +142,4 @@ If you somehow fixed the issues that appeared during the install or made a guide
 
 # Thanks
 
-As you may or may not have noticed I cloned [vadmium's](https://github.com/vadmium) [mkinitcpio-dir](https://github.com/vadmium/mkinitcpio-dir), it had some issues while builing so that's why I cloned it. And he made the initcpio script, so huge thanks to him.
+As you may or may not have noticed I cloned [vadmium's](https://github.com/vadmium) [mkinitcpio-dir](https://github.com/vadmium/mkinitcpio-dir), it had some issues while building so that's why I cloned it. And he made the initcpio script, so huge thanks to him.
