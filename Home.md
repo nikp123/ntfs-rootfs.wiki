@@ -66,7 +66,7 @@ If you have a Windows installation I suggest you create a directory that will co
 
 Don't forget to disable Secure Boot, Fast boot and Hibernation. This will prevent you from Linux not being able to boot because the partition is unbootable.
 
-Once your done, you need find a compatible distro or try to install on your own and possibly contribute to this guide ;)
+Once you're done, you need find a compatible distro or try to install on your own and possibly contribute to this guide ;)
 
 ## ArchLinux
 
