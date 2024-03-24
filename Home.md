@@ -112,7 +112,7 @@ Save, exit, and run ```mkinitcpio -p linux``` to generate the initram.
 
 Open up the configuration for your bootloader and add the following to your linux kernel line.
 
-```rootfstype=ntfs-3g rootflags="permissions,recover,noatime (for those who want better performance)"``` for those who install it directly on the drive and additionally add ```dir=/$YOURLINUXDIR``` for those who installed it in a directory.
+```rootfstype=ntfs-3g rootflags="permissions,acl,recover,noatime (for those who want better performance)"``` for those who install it directly on the drive and additionally add ```dir=/$YOURLINUXDIR``` for those who installed it in a directory.
 
 Regenerate your bootloader configuration if you have to and proceed further.
 
@@ -132,9 +132,9 @@ And for those who don't run in a subdirectory, add the mount options we added ea
 
 ### Final notes
 
-You will not be able to properly shutdown, reboot the system.
+You will not be able to properly shutdown, reboot the system. Apparently fixed by using ACL flag (see: https://github.com/nikp123/ntfs-rootfs/issues/5). Please tell me if it works so I can take this comment out.
 
-Instead, when shutting down you will have to after some time manually power off the system.
+This comment is irrelevant if the ``acl`` flag actually works: Instead, when shutting down you will have to after some time manually power off the system.
 
 # Contribution
 
